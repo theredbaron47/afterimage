@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Find archival footage by the way it looks and feels.">
+  <title>Afterimage — Archival footage search</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+  <script defer src="/workspace.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="/" aria-label="Afterimage home"><span class="mark" aria-hidden="true"></span>afterimage<span class="period">.</span></a>
+      <span class="mast-label">ARCHIVAL FOOTAGE SEARCH</span>
+      <nav class="nav"><a class="jump" href="#results">Footage</a><a id="draft-nav" class="jump" href="#draft-panel">Rough cut</a><a class="jump" href="#workspace">Library &amp; projects <span aria-hidden="true">↘</span></a></nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="search-panel" aria-labelledby="search-title">
+      <div class="hero">
+        <h1 id="search-title">Find the <em>feeling.</em></h1>
+        <p>Describe the shot you want. See the moments that match.</p>
+      </div>
+      <form id="search-form">
+        <div class="prompt-box">
+          <label for="prompt">Describe your footage</label>
+          <textarea id="prompt" name="prompt" maxlength="500" rows="2" required placeholder="Empty city streets at dusk, grainy black and white, a quiet and uneasy mood…"></textarea>
+          <button class="primary" id="submit-search" type="submit">Search footage <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="controls">
+          <fieldset>
+            <legend>Collections</legend>
+            <label class="source-chip"><input name="source" type="checkbox" value="prelinger" checked>Prelinger</label>
+            <label class="source-chip" title="Internet Archive video outside Prelinger"><input name="source" type="checkbox" value="archive" checked>Internet Archive</label>
+            <label class="source-chip"><input name="source" type="checkbox" value="loc" checked>Library of Congress</label>
+            <label class="source-chip"><input name="source" type="checkbox" value="nasa" checked>NASA</label>
+            <label class="source-chip"><input name="source" type="checkbox" value="commons" checked>Wikimedia Commons</label>
+          </fieldset>
+          <details class="refine">
+            <summary>Refine search</summary>
+            <div class="refine-fields">
+              <label for="terms">Catalog terms <span>Optional</span></label>
+              <input id="terms" maxlength="180" placeholder="e.g. city traffic; Manhattan streets">
+              <small>Use a place, subject or event. Separate alternative phrases with a semicolon.</small>
+              <label for="avoid">Avoid <span>Optional</span></label>
+              <input id="avoid" maxlength="250" placeholder="e.g. crowds, title cards">
+              <label class="deep"><input id="deep" type="checkbox">Keep checking videos through longer runs of misses</label>
+            </div>
+          </details>
+        </div>
+        <div class="search-scope">
+          <label for="scope">Search</label>
+          <select id="scope">
+            <option value="live">Search live archives for this prompt</option>
+            <option value="local">Indexed footage only</option>
+          </select>
+        </div>
+        <p id="scope-note">Search the selected archives for this prompt and analyze matching footage.</p>
+        <label class="deep index-only"><input id="sequence" type="checkbox">Verify consecutive frames · Beta</label>
+        <div id="error" class="error" role="alert" hidden></div>
+      </form>
+    </section>
+
+    <details class="library" id="library">
+      <summary>Build the shot index <span id="library-count"></span></summary>
+      <div class="library-body">
+        <p>Index reels ahead of a search to find shots even when the archive record never mentions them. Collection batches use the collections selected above.</p>
+        <div class="library-actions">
+          <button class="secondary" type="button" id="start-crawl">Index selected catalogs in background</button>
+          <button class="secondary" type="button" id="pause-crawl">Pause background indexing</button>
+          <button class="secondary" type="button" id="browse-index">Index next collection batch</button>
+          <button class="secondary" type="button" id="previous-index">Index previously found reels</button>
+        </div>
+        <form id="link-index">
+          <label for="reel-links">Archive item links</label>
+          <textarea id="reel-links" maxlength="3000" rows="2" required placeholder="One archive item link per line"></textarea>
+          <button class="secondary" type="submit">Index these reels</button>
+        </form>
+        <ul id="crawl-status" class="index-details" aria-label="Background indexing progress"></ul>
+        <div id="index-status" class="index-status" role="status" aria-live="polite" hidden></div>
+        <ul id="index-details" class="index-details" hidden></ul>
+      </div>
+    </details>
+
+    <details class="library draft-panel" id="draft-panel">
+      <summary>Build a rough cut from a brief</summary>
+      <form id="draft-form" class="library-body">
+        <label for="draft-brief">Describe the whole video</label>
+        <textarea id="draft-brief" maxlength="2700" rows="3" required placeholder="Open on a crowded city street, then cut to people skating at dusk, and end on a quiet snow-covered park. Grainy and black and white throughout."></textarea>
+        <div class="draft-fields">
+          <label for="draft-name">Project name<input id="draft-name" maxlength="100" placeholder="Optional"></label>
+          <label for="draft-duration">Target seconds<input id="draft-duration" type="number" min="10" max="900" value="60" required></label>
+          <button class="primary" type="submit">Build rough cut <span aria-hidden="true">↗</span></button>
+        </div>
+        <p class="draft-help">Uses the collections and index-only setting above.</p>
+        <div id="draft-status" class="progress" role="status" hidden></div>
+        <ul id="draft-details" class="index-details" hidden></ul>
+        <button type="button" class="secondary" id="open-draft" hidden>Open editable draft</button>
+      </form>
+    </details>
+
+    <details class="library" id="semantic-panel">
+      <summary>SigLIP shot search</summary>
+      <div class="library-body">
+        <div class="library-actions">
+          <button class="secondary" id="semantic-index" type="button">Start archive shot indexing</button>
+          <button class="secondary" id="semantic-pause" type="button">Pause</button>
+        </div>
+        <p id="semantic-status" role="status"></p>
+        <form id="semantic-form" class="inline-form">
+          <label class="sr-only" for="semantic-prompt">Visual shot prompt</label>
+          <input id="semantic-prompt" placeholder="e.g. hazy golden-hour highway" maxlength="500" required>
+          <button class="secondary" type="submit">Search indexed shots</button>
+        </form>
+        <div id="semantic-results"></div>
+      </div>
+    </details>
+
+    <section id="results" class="results" aria-labelledby="results-title">
+      <div class="results-head">
+        <div>
+          <h2 id="results-title">Footage index</h2>
+          <div id="progress" class="progress" role="status" aria-live="polite" hidden></div>
+        </div>
+        <label class="sort" id="sort-control" hidden>Sort by
+          <select id="sort"><option value="vibe">Vibe score</option><option value="date">Date</option><option value="title">Title</option></select>
+        </label>
+      </div>
+      <button id="stop-search" class="secondary more" type="button" hidden>Stop scanning</button>
+      <div id="source-status" class="source-status" hidden></div>
+      <div id="clip-tools" class="clip-tools" hidden>
+        <label for="clip-destination">Save clips to <select id="clip-destination"></select></label>
+        <label for="match-view">Matches <select id="match-view"><option value="direct">Direct matches</option><option value="supporting">Supporting footage</option><option value="all">All clips</option></select></label>
+      </div>
+      <div id="clip-feedback" class="progress" role="status" hidden></div>
+      <div id="examples" class="examples">
+        <span>Try a search</span>
+        <button type="button" data-query="Crowds walking on city streets, black and white, documentary street footage" data-terms="street scene;city streets">Crowds on city streets <span aria-hidden="true">↗</span></button>
+        <button type="button" data-query="A rocket climbing through smoke and clouds, high contrast, dramatic sense of scale" data-terms="rocket launch;Apollo launch">Rocket launch through smoke <span aria-hidden="true">↗</span></button>
+        <button type="button" data-query="Families on a summer beach, warm faded color, relaxed home movie look" data-terms="summer beach;beach home movies">A faded summer home movie <span aria-hidden="true">↗</span></button>
+      </div>
+      <div id="empty" class="empty" hidden></div>
+      <div id="cards" class="cards"></div>
+      <button id="search-more" class="secondary more" type="button" hidden>Check more matching videos</button>
+      <details id="issues" class="issues" hidden><summary>Search details</summary><ul></ul></details>
+    </section>
+    <section id="workspace" class="workspace" aria-labelledby="workspace-title">
+      <div class="workspace-heading">
+        <h2 id="workspace-title">Library &amp; projects</h2>
+        <p>Saved on this device.</p>
+      </div>
+      <p id="workspace-status" class="progress" role="status" hidden></p>
+      <div class="workspace-grid">
+        <section class="workspace-panel" aria-labelledby="library-heading">
+          <h3 id="library-heading">Saved footage</h3>
+          <div id="saved-list"></div>
+        </section>
+        <section class="workspace-panel" aria-labelledby="projects-heading">
+          <h3 id="projects-heading">Projects</h3>
+          <form id="create-project" class="inline-form">
+            <label for="project-name" class="sr-only">Project name</label>
+            <input id="project-name" maxlength="100" placeholder="New project name" required>
+            <button class="secondary" type="submit">Create project</button>
+          </form>
+          <label class="project-picker" for="project-select" id="project-picker" hidden>Open project
+            <select id="project-select"></select>
+          </label>
+          <div id="project-board"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <dialog id="clip-dialog" aria-labelledby="clip-title">
+    <div class="dialog-top"><span id="clip-source" class="archive-label"></span><form method="dialog"><button class="close" aria-label="Close clip">×</button></form></div>
+    <h2 id="clip-title"></h2>
+    <div class="dialog-grid">
+      <div>
+        <div class="player"><video id="video" controls muted playsinline preload="none"></video></div>
+        <button id="play-match" type="button" class="secondary" hidden>Play matching moment</button>
+        <p id="playback-error" class="playback-error" hidden>Preview unavailable in this browser. You can open the source record below.</p>
+        <h3>Matched shots and moments</h3>
+        <div id="moments" class="moments"></div>
+      </div>
+      <aside class="clip-details">
+        <h3>Save footage</h3>
+        <form id="save-footage" class="save-form">
+          <label for="save-length">Length
+            <select id="save-length"><option value="range">Selected range</option><option value="full">Full source</option></select>
+          </label>
+          <div id="trim-fields" class="film-trim">
+            <div class="film-track">
+              <div id="trim-stills" class="trim-stills" aria-label="Timeline thumbnails"></div>
+              <div id="trim-band" class="trim-band"></div>
+              <input id="in-point" type="range" min="0" step="0.001" aria-label="Clip start">
+              <input id="out-point" type="range" min="0" step="0.001" aria-label="Clip end">
+            </div>
+            <output id="trim-label" for="in-point out-point"></output>
+            <div class="trim-actions">
+              <button type="button" class="secondary" id="trim-zoom">Zoom to selection</button>
+              <button type="button" class="secondary" id="trim-preview">Preview trim</button>
+              <button type="button" class="secondary" id="trim-download">Download trim ↓</button>
+            </div>
+          </div>
+          <label for="save-project">Destination <select id="save-project"></select></label>
+          <button class="secondary" type="submit" id="save-clip">Save to library</button>
+          <p id="save-status" class="progress" role="status" hidden></p>
+        </form>
+        <h3>Available files</h3>
+        <div id="files"></div>
+        <h3>Rights and access</h3>
+        <p id="rights"></p>
+        <a id="rights-link" target="_blank" rel="noopener">Rights details ↗</a>
+        <a id="record" target="_blank" rel="noopener">Open archive record ↗</a>
+        <p id="description" class="description"></p>
+      </aside>
+    </div>
+  </dialog>
+  <dialog id="workspace-preview" aria-labelledby="workspace-preview-title">
+    <div class="dialog-top"><span id="preview-label" class="archive-label"></span><form method="dialog"><button class="close" aria-label="Close preview">×</button></form></div>
+    <h2 id="workspace-preview-title"></h2>
+    <div class="player preview-player"><video id="workspace-video" controls playsinline muted preload="none"></video></div>
+  </dialog>
+  <footer class="shell">Powered by public archive catalogs and on-device footage analysis.</footer>
+</body>
+</html>

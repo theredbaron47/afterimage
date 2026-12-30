@@ -1,0 +1,226 @@
+prompt,method,rank,media_id,anchor,in,out,label
+0,current,1,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,12.767,10.767,16.233,Y
+0,current,2,nasa:KSC-20230507-MH-RLS01-TROPICS_Rocket_Launch-Rocket_Lab-WON_3330130,19.067,10.534,30.067,Y
+0,sig,1,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,12.1333,10.7667,13.5333,Y
+0,sig,2,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,7.9667,7.0,8.9333,Y
+0,sig,3,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,9.8333,8.9333,10.7667,Y
+0,sig,4,nasa:KSC-20230507-MH-RLS01-TROPICS_Rocket_Launch-Rocket_Lab-WON_3330130,20.5667,11.0667,30.1,Y
+0,sig,5,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,20.2,18.7667,21.6333,-
+0,sig,6,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,17.5,16.2333,18.7667,-
+0,sig,7,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,40.0333,33.4667,40.0667,-
+0,sig,8,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,14.8667,13.5333,16.2333,-
+0,sig,9,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,2.5,0.0,5.0,-
+0,sig,10,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,33.2,32.9667,33.4667,-
+0,verified,1,nasa:KSC-20230507-MH-RLS01-TROPICS_Rocket_Launch-Rocket_Lab-WON_3330130,19.067,14.067,29.417,Y
+0,verified,2,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,8.0,7.04,8.35,Y
+0,verified,3,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,12.767,10.807,14.117,Y
+0,verified,4,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,9.933,8.973,10.283,Y
+0,union,1,nasa:KSC-20230507-MH-RLS01-TROPICS_Rocket_Launch-Rocket_Lab-WON_3330130,19.067,14.067,29.417,Y
+0,union,2,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,8.0,7.04,8.35,Y
+0,union,3,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,12.767,10.807,14.117,Y
+0,union,4,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,9.933,8.973,10.283,Y
+1,current,1,archive:CEP_00_002,9.209,9.209,16.716,Y
+1,sig,1,archive:CEP_00_002,4.6046,4.4044,4.8048,Y
+1,sig,2,archive:CEP_00_002,23.9239,23.6236,24.2576,R
+1,sig,3,archive:CEP_00_002,5.8058,5.2052,6.4064,R
+1,sig,4,archive:CEP_00_002,9.009,8.8088,9.2092,R
+1,sig,5,archive:CEP_00_002,20.6206,20.4204,20.8208,R
+1,sig,6,archive:CEP_00_002,2.2022,2.002,2.4024,R
+1,sig,7,archive:CEP_00_002,19.4194,19.2192,19.6196,R
+1,sig,8,archive:CEP_00_002,10.6106,10.4104,10.8108,R
+1,sig,9,archive:CEP_00_002,19.8198,19.6196,20.02,R
+1,sig,10,archive:CEP_00_002,0.4004,0.0,0.8008,R
+1,verified,1,archive:CEP_00_002,10.21,9.249,11.561,Y
+1,union,1,archive:CEP_00_002,10.21,9.249,11.561,Y
+2,current,1,commons:80398197,98.966,88.238,103.304,Y
+2,current,2,commons:80398197,40.04,36.036,49.449,Y
+2,current,3,commons:80398197,77.51,77.51,81.949,Y
+2,current,4,commons:80398197,172.639,159.927,180.28,-
+2,current,5,commons:80398197,19.92,15.916,28.995,-
+2,current,6,commons:80398197,147.214,145.212,150.117,Y
+2,current,7,commons:80398197,266.7,263.697,270.303,Y
+2,current,8,loc:00694411:0,26.417,17.709,34.75,Y
+2,current,9,loc:00694411:0,54.75,40.584,62.375,-
+2,sig,1,loc:00694411:0,14.4167,14.4167,65.1667,Y
+2,sig,2,commons:80398197,103.2698,77.5108,103.3032,Y
+2,sig,3,commons:80398197,51.7851,7.5409,51.8184,Y
+2,sig,4,commons:80398197,178.4116,170.9374,185.9191,Y
+2,sig,5,commons:80398197,158.525,158.525,164.5644,Y
+2,sig,6,commons:80398197,75.0083,72.5391,77.5108,-
+2,sig,7,commons:80398197,3.7704,0.0,7.5409,-
+2,sig,8,loc:00694183:0,19.1667,0.0,38.375,Y
+2,sig,9,commons:80398197,154.3208,150.1166,158.525,-
+2,sig,10,commons:80398197,103.3032,103.3032,120.2535,-
+2,verified,1,commons:80398197,98.966,90.966,103.264,Y
+2,verified,2,loc:00694411:0,26.417,21.417,34.71,Y
+2,verified,3,commons:80398197,78.511,77.55,81.865,Y
+2,verified,4,commons:80398197,40.04,36.076,51.401,Y
+2,verified,5,loc:00694183:0,22.292,21.292,25.642,Y
+2,verified,6,commons:80398197,27.928,19.928,28.955,-
+2,verified,7,commons:80398197,163.53,158.565,164.524,Y
+2,verified,8,commons:80398197,33.0,29.035,35.996,Y
+2,verified,9,commons:80398197,147.214,145.252,149.566,Y
+2,verified,10,commons:80398197,12.546,7.581,14.898,Y
+2,union,1,commons:80398197,98.966,90.966,103.264,Y
+2,union,2,loc:00694411:0,26.417,21.417,34.71,Y
+2,union,3,commons:80398197,78.511,77.55,81.865,Y
+2,union,4,commons:80398197,163.53,158.565,164.524,Y
+2,union,5,commons:80398197,40.04,36.076,51.401,Y
+2,union,6,loc:00694183:0,19.917,18.917,20.252,Y
+2,union,7,commons:80398197,27.928,19.928,28.955,-
+2,union,8,commons:80398197,33.0,29.035,35.996,Y
+2,union,9,commons:80398197,75.542,72.579,76.893,-
+2,union,10,commons:80398197,178.245,176.283,179.596,Y
+3,current,1,commons:80398197,277.878,273.874,278.178,Y
+3,sig,1,commons:80398197,273.8736,273.8736,286.4195,Y
+3,sig,2,commons:80398197,273.8402,221.5213,273.8736,-
+3,sig,3,commons:80398197,103.3032,103.3032,120.2535,-
+3,sig,4,loc:00694411:0,39.7917,14.4167,65.1667,-
+3,sig,5,commons:80398197,150.1166,150.1166,158.525,-
+3,sig,6,commons:80398197,158.525,158.525,164.5644,-
+3,sig,7,commons:80398197,178.4116,170.9374,185.9191,-
+3,sig,8,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,18.4,10.1667,18.4333,-
+3,sig,9,prelinger:lookforexits,0.0,0.0,28.7955,-
+3,sig,10,loc:00694411:0,14.375,0.0,14.4167,-
+3,verified,1,commons:80398197,276.877,273.914,278.138,Y
+3,union,1,commons:80398197,276.877,273.914,278.138,Y
+4,current,1,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,39.967,31.267,49.017,-
+4,current,2,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,3.0,0,5.533,Y
+4,current,3,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,22.567,12.784,25.767,Y
+4,sig,1,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,52.9333,50.9333,54.9667,Y
+4,sig,2,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,3.1,0.6667,5.5333,Y
+4,sig,3,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,23.7667,21.7667,25.7667,Y
+4,sig,4,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,35.3333,34.5333,36.1667,-
+4,sig,5,prelinger:lookforexits,28.7621,0.0,28.7955,-
+4,sig,6,commons:80398197,185.8857,170.9374,185.9191,-
+4,sig,7,commons:80398197,202.0685,185.9191,202.1019,-
+4,sig,8,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,39.6,38.9,40.3,-
+4,sig,9,commons:80398197,170.9041,164.5644,170.9374,-
+4,sig,10,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,36.8333,36.1667,37.5333,-
+4,verified,1,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,52.933,50.973,54.927,Y
+4,verified,2,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,3.0,1.0,5.35,Y
+4,verified,3,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,24.567,22.567,25.727,Y
+4,union,1,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,52.933,50.973,54.927,Y
+4,union,2,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,3.0,1.0,5.35,Y
+4,union,3,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,24.567,22.567,25.727,Y
+5,sig,1,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,30.2667,29.6,30.9333,-
+5,sig,2,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,33.4667,33.4667,40.0667,-
+5,sig,3,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,33.2,32.9667,33.4667,-
+5,sig,4,commons:80398197,75.0083,72.5391,77.5108,-
+5,sig,5,commons:80398197,63.3633,63.3633,72.5391,-
+5,sig,6,prelinger:lookforexits,0.0,0.0,28.7955,-
+5,sig,7,commons:80398197,51.8184,51.8184,63.3633,-
+5,sig,8,nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988,31.9,30.9333,32.8667,-
+5,sig,9,commons:80398197,158.525,158.525,164.5644,-
+5,sig,10,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,38.2,37.5333,38.9,-
+6,current,1,commons:80398197,98.966,88.238,103.304,-
+6,current,2,commons:80398197,23.924,15.916,28.995,-
+6,current,3,commons:80398197,77.51,77.51,81.949,-
+6,current,4,commons:80398197,40.04,36.036,49.449,-
+6,current,5,commons:80398197,117.317,108.141,120.254,-
+6,current,6,commons:80398197,280.514,264.698,286.42,-
+6,current,7,commons:80398197,7.007,0,7.541,-
+6,current,8,commons:80398197,172.105,159.659,183.517,-
+6,current,9,commons:80398197,248.882,248.882,263.697,-
+6,current,10,commons:80398197,147.214,145.212,150.117,-
+6,sig,1,commons:80398197,103.2698,77.5108,103.3032,-
+6,sig,2,loc:00694411:0,14.4167,14.4167,65.1667,-
+6,sig,3,commons:80398197,51.7851,7.5409,51.8184,-
+6,sig,4,commons:80398197,3.7704,0.0,7.5409,-
+6,sig,5,commons:80398197,158.525,158.525,164.5644,-
+6,sig,6,commons:80398197,122.6892,120.2535,125.125,-
+6,sig,7,commons:80398197,178.4116,170.9374,185.9191,-
+6,sig,8,commons:80398197,75.0083,72.5391,77.5108,-
+6,sig,9,commons:80398197,120.2201,103.3032,120.2535,-
+6,sig,10,commons:80398197,158.4917,150.1166,158.525,-
+7,current,1,archive:CEP_00_002,0,0,2.002,Y
+7,current,2,archive:CEP_00_002,15.215,9.209,24.26,R
+7,sig,1,archive:CEP_00_002,4.6046,4.4044,4.8048,Y
+7,sig,2,archive:CEP_00_002,19.8198,19.6196,20.02,R
+7,sig,3,archive:CEP_00_002,6.8068,6.4064,7.2072,R
+7,sig,4,archive:CEP_00_002,23.9239,23.6236,24.2576,R
+7,sig,5,archive:CEP_00_002,3.4034,3.2032,3.6036,R
+7,sig,6,archive:CEP_00_002,7.8078,7.6076,8.008,R
+7,sig,7,archive:CEP_00_002,9.009,8.8088,9.2092,R
+7,sig,8,archive:CEP_00_002,0.4004,0.0,0.8008,R
+7,sig,9,archive:CEP_00_002,2.2022,2.002,2.4024,R
+7,sig,10,archive:CEP_00_002,5.8058,5.2052,6.4064,R
+7,verified,1,archive:CEP_00_002,7.007,5.005,8.358,Y
+7,union,1,archive:CEP_00_002,7.007,5.005,8.358,Y
+8,current,1,commons:80398197,43.043,36.036,51.818,Y
+8,current,2,commons:80398197,99.967,90.958,103.304,-
+8,current,3,commons:80398197,147.214,145.212,150.117,Y
+8,current,4,commons:80398197,251.885,248.882,263.697,Y
+8,current,5,commons:80398197,81.949,81.949,90.958,-
+8,sig,1,commons:80398197,158.525,158.525,164.5644,-
+8,sig,2,commons:80398197,150.0833,135.1016,150.1166,Y
+8,sig,3,commons:80398197,103.2698,77.5108,103.3032,-
+8,sig,4,commons:80398197,122.6892,120.2535,125.125,-
+8,sig,5,commons:80398197,51.7851,7.5409,51.8184,-
+8,sig,6,loc:00694411:0,65.125,14.4167,65.1667,-
+8,sig,7,commons:80398197,51.8184,51.8184,63.3633,-
+8,sig,8,commons:80398197,178.4116,170.9374,185.9191,-
+8,sig,9,commons:80398197,221.4879,202.1019,221.5213,-
+8,sig,10,commons:80398197,3.7704,0.0,7.5409,-
+8,verified,1,commons:80398197,44.044,36.076,46.396,Y
+8,verified,2,loc:00694183:0,22.292,21.292,31.642,-
+8,verified,3,commons:80398197,99.967,97.965,103.264,-
+8,verified,4,commons:80398197,148.215,145.252,149.566,Y
+8,verified,5,loc:00694411:0,61.75,60.75,62.1,-
+8,verified,6,commons:80398197,251.885,248.922,257.24,Y
+8,verified,7,commons:80398197,82.139,81.989,87.304,-
+8,verified,8,commons:80398197,133.734,128.769,135.062,-
+8,verified,9,loc:00694411:0,21.417,14.457,32.767,-
+8,verified,10,commons:80398197,220.42,213.413,220.77,-
+8,union,1,commons:80398197,44.044,36.076,46.396,Y
+8,union,2,loc:00694183:0,22.292,21.292,31.642,-
+8,union,3,commons:80398197,99.967,97.965,103.264,-
+8,union,4,commons:80398197,148.215,145.252,149.566,Y
+8,union,5,loc:00694411:0,61.75,60.75,62.1,-
+8,union,6,commons:80398197,251.885,248.922,257.24,Y
+8,union,7,commons:80398197,133.734,128.769,135.062,-
+8,union,8,commons:80398197,82.139,81.989,87.304,-
+8,union,9,loc:00694411:0,21.417,14.457,32.767,-
+8,union,10,commons:80398197,220.42,213.413,220.77,-
+9,current,1,archive:CEP_00_002,10.21,9.209,24.26,-
+9,sig,1,archive:CEP_00_002,6.8068,6.4064,7.2072,-
+9,sig,2,archive:CEP_00_002,0.4004,0.0,0.8008,-
+9,sig,3,archive:CEP_00_002,23.9239,23.6236,24.2576,-
+9,sig,4,archive:CEP_00_002,11.8118,11.6116,12.012,-
+9,sig,5,archive:CEP_00_002,4.6046,4.4044,4.8048,-
+9,sig,6,archive:CEP_00_002,9.009,8.8088,9.2092,-
+9,sig,7,archive:CEP_00_002,15.6156,14.4144,16.8168,-
+9,sig,8,archive:CEP_00_002,4.004,3.6036,4.4044,-
+9,sig,9,archive:CEP_00_002,7.8078,7.6076,8.008,-
+9,sig,10,archive:CEP_00_002,19.8198,19.6196,20.02,-
+10,current,1,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,38.9,22.716,46.416,-
+10,current,2,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,6.533,0,22.716,Y
+10,current,3,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,53.933,50.933,54.967,-
+10,sig,1,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,35.3333,34.5333,36.1667,-
+10,sig,2,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,38.2,37.5333,38.9,Y
+10,sig,3,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,39.6,38.9,40.3,-
+10,sig,4,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,7.4667,6.8333,8.1333,Y
+10,sig,5,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,44.9,42.1333,47.6667,-
+10,sig,6,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,6.1667,5.5333,6.8333,Y
+10,sig,7,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,3.1,0.6667,5.5333,-
+10,sig,8,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,50.0333,49.1667,50.9333,-
+10,sig,9,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,52.9333,50.9333,54.9667,-
+10,sig,10,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,23.7667,21.7667,25.7667,-
+10,verified,1,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,6.533,5.573,6.793,Y
+10,verified,2,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,38.533,37.573,38.86,Y
+10,verified,3,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,39.967,39.007,40.26,-
+10,verified,4,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,37.167,36.207,37.493,-
+10,verified,5,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,50.167,49.207,50.517,-
+10,verified,6,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,27.917,27.767,29.96,-
+10,verified,7,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,2.0,1.0,5.35,-
+10,verified,8,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,52.933,50.973,54.927,-
+10,union,1,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,6.533,5.573,6.793,Y
+10,union,2,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,38.533,37.573,38.86,Y
+10,union,3,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,39.967,39.007,40.26,-
+10,union,4,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,37.167,36.207,37.493,-
+10,union,5,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,50.167,49.207,50.517,-
+10,union,6,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,2.0,1.0,5.35,-
+10,union,7,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,52.933,50.973,54.927,-
+10,union,8,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,27.917,27.767,29.96,-
+10,union,9,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,24.567,21.567,25.727,-
+10,union,10,nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut,35.533,34.573,35.883,-

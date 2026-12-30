@@ -1,0 +1,41 @@
+{
+  "reels": {
+    "archive:CEP_00_002": "aab1e61cccf993f0b7746478c635cca875e19e10b3509f23cf415958107b8df3",
+    "commons:80398197": "3cd4aafeae16d787351829a8caee2bb284c69828f54490b0d3b002a2c808ba1b",
+    "commons:164137157": "969c648601d2546cc455e6dd8c331ebfb88b51b61053b73cee734f6943c600cd",
+    "loc:00694411:0": "0c648b3fa85b985b5a31a1cc0f6ae25f41d75995b32cfc9fad5a17529b7e5148",
+    "loc:00694183:0": "6d96bfa2bc2b9ffd27b80f3a213b3da62c8a22cc0519c72444453fd1284ab8ff",
+    "loc:00694310:0": "d11eda5491c5d0ddc920687ff9048183db58b306d68f3cf7ea5a34f0683cc50d",
+    "nasa:KSC-20240525-MH-RKL01-0001-Rocket_Lab_PREFIRE_1_Launch_1080p-M6988": "166061bc4a6b087049e6183abcd9fb6cb42ddc537db6722cdb67e9e51b197645",
+    "nasa:KSC-20230507-MH-RLS01-TROPICS_Rocket_Launch-Rocket_Lab-WON_3330130": "0507bd218f7d24bd00ff4c64df980f1312702d8dedc3adb1fbff1b69d63e2375",
+    "nasa:NHQ_2020_0225_Tuskegee Airman Wants YOU to Be an Astronaut": "d23c424fef12d3b7aed63b7bbe8c3da9d3bc33e3bd6c4786e4f50ed926f1908f",
+    "prelinger:lookforexits": "fe5523ede9a64cb6da0ae9b29e9e1d9943ced449ed3cc76eb4e2841c07af76fc"
+  },
+  "queries": [
+    "rocket lifting off with a visible exhaust plume",
+    "people ice skating outdoors",
+    "busy black and white city streets with pedestrians",
+    "steam locomotive rolling along railroad tracks",
+    "a person speaking straight to camera indoors",
+    "hands repairing a mechanical watch",
+    "quiet black and white street with little movement",
+    "people ice skating outdoors in New York in 1902"
+  ],
+  "holdout": [
+    "horse drawn carriages on a street",
+    "people ice skating in Paris",
+    "an astronaut wearing a space suit"
+  ],
+  "budget": 10,
+  "known": [
+    "PREFIRE wide and tight, TROPICS ascent",
+    "Central Park rink",
+    "Swedish pedestrians and Chinatown",
+    "Swedish locomotive 277.878",
+    "indoor presenter 52.93",
+    "none",
+    "none",
+    "Central Park rink"
+  ],
+  "rubric": "Visible subject and action at anchor within playable trim. Explicit context requires corroboration. Ambiguous, wrong look, supporting and title cards fail. Count independently usable nonoverlapping shots per prompt, including same reel. Repeated uploads and fragments of one uninterrupted view count once for variety."
+}
